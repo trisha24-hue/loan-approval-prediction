@@ -3,6 +3,7 @@
 ## Dataset
 Kaggle - Loan Approval Prediction Dataset
 Link: https://www.kaggle.com/datasets/bhanupratapbiswas/loan-approval-prediction-case-study
+[Read the full report (PDF)] -> file:///C:/Users/harin/Downloads/Loan%20Approval%20Prediction%20Report%20(1)%20(1).pdf
 
 
 ## Tools Used
