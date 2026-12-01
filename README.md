@@ -3,6 +3,7 @@
 ## Dataset
 Kaggle - Loan Approval Prediction Dataset
 Link: https://www.kaggle.com/datasets/bhanupratapbiswas/loan-approval-prediction-case-study
+📄 [Read the full report (PDF)](Loan_Approval_Report.pdf)
 
 ## Tools Used
 Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, SMOTE
